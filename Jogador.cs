@@ -2,10 +2,10 @@ namespace Jokenpo;
 
 public class Jogador
 {
-    public string Nome { get; protected set; }
+    public string Nome { get; set; }
     public int Pontos { get; set; }
 
-    protected Jogador(string nome)
+    public Jogador(string nome)
     {
         Nome = nome;
         Pontos = 0;
@@ -13,7 +13,6 @@ public class Jogador
 
     public virtual Opcao Escolher()
     {
-        // Implementação padrão - será sobrescrita pelas classes filhas
         return Opcao.Pedra;
     }
 }

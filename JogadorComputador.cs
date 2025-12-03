@@ -2,17 +2,13 @@ namespace Jokenpo;
 
 public class JogadorComputador : Jogador
 {
-    private readonly Random _random;
+    private Random random = new Random();
 
-    public JogadorComputador(string nome) : base(nome)
-    {
-        _random = new Random();
-    }
+    public JogadorComputador(string nome) : base(nome) { }
 
     public override Opcao Escolher()
     {
-        int escolha = _random.Next(1, 4);
-        return (Opcao)escolha;
+        return (Opcao)random.Next(1, 4);
     }
 }
 
